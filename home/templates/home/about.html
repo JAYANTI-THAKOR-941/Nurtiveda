@@ -1,0 +1,417 @@
+{% extends 'home/base.html' %}
+{% load static %}
+
+{% block title %}About Us - NutriVeda{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/about.css' %}?v=2">
+{% endblock %}
+
+{% block content %}
+
+<!-- Premium About Hero -->
+<section class="nv-about-hero">
+    <div class="nv-about-grid">
+        <div class="nv-about-copy">
+            <nav class="nv-about-breadcrumb" aria-label="Breadcrumb">
+                <a href="{% url 'home' %}">Home</a>
+                <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
+                <span>About Us</span>
+            </nav>
+            <span class="nv-about-label"><i class="fa-solid fa-leaf"></i> THE STORY BEHIND NUTRIVEDA</span>
+            <h1>Rooted in Nature.<br><span>Inspired by Wellness.</span></h1>
+            <p>We believe that good food is the foundation of a good life. Our purpose is to bring wholesome nutrition and mindful eating into your everyday routine.</p>
+            <a class="nv-about-button" href="#our-story">Discover Our Story <i class="fa-solid fa-arrow-down"></i></a>
+            <div class="nv-about-note">
+                <i class="fa-solid fa-seedling"></i>
+                <div><strong>Inspired by Nature</strong><small>Driven by wellness</small></div>
+            </div>
+        </div>
+        <div class="nv-about-visual">
+            <img src="{% static 'images/about-hero.png' %}" alt="A fresh bowl of wholesome ingredients" fetchpriority="high">
+            <div class="nv-about-float"><i class="fa-solid fa-hand-holding-heart"></i><div><strong>Made With Purpose</strong><small>Goodness in every bite.</small></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Story Section -->
+
+<section class="about-story" id="our-story">
+
+    <div class="about-container story-grid">
+
+        <div class="story-image">
+
+            <img src="https://images.openai.com/static-rsc-4/GmWOHQDJPgi6M8LrHApx3MbkJPVLLEKQ8sRebLbHHBYYeScaR750Tn9LxRqaw883ZJubW-O0tt-6SuhMLUqCfZ_UNApMPNxmRu8lmuJq4vs419owNhzW4Q40a8KoKeV23Pj_aPFZTO0IC9-eVNp31pG0sSTybnZOfZmOmT4hPX3dv7Er0f7WVAnNHL872TNx?purpose=fullsize"
+                 alt="Fresh and healthy NutriVeda food"
+                 loading="lazy">
+
+            <div class="story-image-card">
+
+                <i class="fa-solid fa-seedling"></i>
+
+                <div>
+                    <h3>Nourish Naturally</h3>
+                    <p>Goodness in every bite</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="story-content">
+
+            <span class="section-tag">
+                OUR STORY
+            </span>
+
+            <h2>
+                Healthy Living Starts
+                <span>With What You Eat.</span>
+            </h2>
+
+            <p>
+                At NutriVeda, we believe that healthy eating
+                should be simple, enjoyable and a natural
+                part of everyday life.
+            </p>
+
+            <p>
+                Our approach brings together fresh ingredients,
+                balanced nutrition and delicious flavors.
+                We aim to help individuals make better food
+                choices without compromising on taste.
+            </p>
+
+            <p>
+                Whether you are beginning your wellness journey
+                or looking to maintain a healthy lifestyle,
+                NutriVeda is here to support your goals.
+            </p>
+
+            <div class="story-points">
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Fresh and carefully selected ingredients
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Thoughtfully prepared meals
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Focus on balanced nutrition
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Healthy lifestyle made simple
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Mission and Vision -->
+
+<section class="about-purpose">
+
+    <div class="about-container">
+
+        <div class="about-section-heading">
+
+            <span class="section-tag">
+                OUR PURPOSE
+            </span>
+
+            <h2>Driven by a Healthier Future</h2>
+
+            <p>
+                Our mission and vision guide everything
+                we do at NutriVeda.
+            </p>
+
+        </div>
+
+        <div class="purpose-grid">
+
+            <div class="purpose-card mission-card">
+
+                <div class="purpose-icon">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+
+                <span class="purpose-number">01</span>
+
+                <h3>Our Mission</h3>
+
+                <p>
+                    To make healthy and nutritious food
+                    accessible, enjoyable and convenient
+                    by encouraging mindful eating and
+                    providing wholesome meal choices
+                    for everyday wellness.
+                </p>
+
+            </div>
+
+            <div class="purpose-card vision-card">
+
+                <div class="purpose-icon">
+                    <i class="fa-solid fa-eye"></i>
+                </div>
+
+                <span class="purpose-number">02</span>
+
+                <h3>Our Vision</h3>
+
+                <p>
+                    To build a healthier future where
+                    balanced nutrition and mindful food
+                    choices become a natural part of
+                    everyone's lifestyle.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Core Values -->
+
+<section class="about-values">
+
+    <div class="about-container">
+
+        <div class="about-section-heading">
+
+            <span class="section-tag">
+                WHAT WE BELIEVE
+            </span>
+
+            <h2>Our Core Values</h2>
+
+            <p>
+                The principles behind the NutriVeda experience.
+            </p>
+
+        </div>
+
+        <div class="values-grid">
+
+            <div class="value-card">
+
+                <div class="value-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+
+                <h3>Freshness</h3>
+
+                <p>
+                    We believe great nutrition begins
+                    with fresh and quality ingredients.
+                </p>
+
+            </div>
+
+            <div class="value-card">
+
+                <div class="value-icon">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+
+                <h3>Wellness</h3>
+
+                <p>
+                    Supporting a balanced lifestyle
+                    through thoughtful food choices.
+                </p>
+
+            </div>
+
+            <div class="value-card">
+
+                <div class="value-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <h3>Quality</h3>
+
+                <p>
+                    Maintaining care and attention
+                    throughout the food preparation process.
+                </p>
+
+            </div>
+
+            <div class="value-card">
+
+                <div class="value-icon">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                </div>
+
+                <h3>Customer Care</h3>
+
+                <p>
+                    Putting customer needs and
+                    satisfaction at the heart of our work.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Why Choose Us -->
+
+<section class="about-why">
+
+    <div class="about-container why-grid">
+
+        <div class="why-content">
+
+            <span class="section-tag">
+                THE NUTRIVEDA DIFFERENCE
+            </span>
+
+            <h2>
+                Why Choose
+                <span>NutriVeda?</span>
+            </h2>
+
+            <p>
+                Healthy food is more than just a meal.
+                It is a step towards a better lifestyle.
+            </p>
+
+            <div class="why-item">
+
+                <div class="why-icon">
+                    <i class="fa-solid fa-carrot"></i>
+                </div>
+
+                <div>
+                    <h3>Wholesome Ingredients</h3>
+                    <p>
+                        Fresh vegetables, grains and
+                        thoughtfully selected ingredients.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="why-item">
+
+                <div class="why-icon">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+
+                <div>
+                    <h3>Delicious & Nutritious</h3>
+                    <p>
+                        Enjoy a balance of great flavors
+                        and everyday nutrition.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="why-item">
+
+                <div class="why-icon">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <div>
+                    <h3>Made With Care</h3>
+                    <p>
+                        Every meal is an opportunity
+                        to make a healthier choice.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="why-item">
+
+                <div class="why-icon">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+                <div>
+                    <h3>Convenient Lifestyle</h3>
+                    <p>
+                        Making healthy eating easier
+                        for your busy everyday routine.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="why-image">
+
+            <img src="https://images.openai.com/static-rsc-4/kwj6AvNbhPA00hYqrgd4wdMAWYj59RZi06QdeYGw7IYbs3i1po0Pmcu2oRVZJuAwLjjob8t9QeqU9SENpu65-Zt2RL6wa8rZ3ZMcBZzBNyIJEj-rznkuNHehCjJANz81QKvrS_wMRrJiP_wq8fkC-KsgdfSVZsDP-FrzX6QLmfHWHCOIVov9ehqUbEN_vV6j?purpose=fullsize"
+                 alt="Balanced and nutritious meals"
+                 loading="lazy">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Call To Action -->
+
+<section class="about-cta-section">
+
+    <div class="about-container">
+
+        <div class="about-cta">
+
+            <div class="cta-decoration"></div>
+
+            <i class="fa-solid fa-seedling cta-leaf"></i>
+
+            <span>YOUR WELLNESS JOURNEY</span>
+
+            <h2>
+                Start Your Healthy
+                Journey Today.
+            </h2>
+
+            <p>
+                Make small, mindful food choices today
+                for a healthier and happier tomorrow.
+            </p>
+
+            <a href="{% url 'contact' %}">
+                Get In Touch
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

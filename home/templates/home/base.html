@@ -1,0 +1,504 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="NutriVeda - Fresh food, balanced nutrition and healthy lifestyle.">
+
+    <title>
+        {% block title %}NutriVeda{% endblock %}
+    </title>
+
+    <!-- Favicon -->
+
+    <link rel="icon"
+          type="image/png"
+          href="{% static 'images/logo.png' %}">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Global CSS -->
+
+    <link rel="stylesheet"
+          href="{% static 'css/style.css' %}?v=3">
+
+          <link rel="stylesheet"
+          href="{% static 'css/contact.css' %}">
+    
+
+    <!-- Page Specific CSS -->
+
+    {% block extra_css %}
+    {% endblock %}
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         Topbar
+    ====================================== -->
+
+    <div class="topbar">
+
+        <div class="topbar-container">
+
+            <p>
+                <i class="fa-solid fa-leaf"></i>
+                Fresh Food. Healthy Lifestyle.
+            </p>
+
+            <div class="topbar-right">
+
+                <span>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Gandhinagar, Gujarat
+                </span>
+
+                <a href="{% url 'contact' %}">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    Help & Support
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         Header
+    ====================================== -->
+
+    <header class="header" id="header">
+
+        <div class="header-container">
+
+            <!-- Brand Logo -->
+
+            <a href="{% url 'home' %}"
+               class="brand-logo"
+               aria-label="NutriVeda Home">
+
+                <img src="{% static 'images/logo.png' %}"
+                     alt="NutriVeda - Nourish Naturally">
+
+            </a>
+
+
+            <!-- Navigation Menu -->
+
+            <nav class="nav-links"
+                 id="navLinks"
+                 aria-label="Main navigation">
+
+                <a href="{% url 'home' %}"
+                   class="{% if request.resolver_match.url_name == 'home' %}active{% endif %}">
+
+                    Home
+
+                </a>
+
+                <a href="{% url 'about' %}"
+                   class="{% if request.resolver_match.url_name == 'about' %}active{% endif %}">
+
+                    About Us
+
+                </a>
+
+                <a href="/menu/"
+                   class="{% if request.resolver_match.url_name == 'menu' %}active{% endif %}">
+
+                    Our Menu
+
+                </a>
+
+                <a href="/plans/"
+                   class="{% if request.resolver_match.url_name == 'plans' %}active{% endif %}">
+
+                    Diet Plans
+
+                </a>
+
+                <a href="{% url 'contact' %}"
+                   class="{% if request.resolver_match.url_name == 'contact' %}active{% endif %}">
+
+                    Contact Us
+
+                </a>
+
+            </nav>
+
+
+            <!-- Header Action Buttons -->
+
+            <div class="header-actions">
+
+                <!-- Shopping Cart -->
+
+                <a href="/cart/"
+                   class="cart-btn"
+                   aria-label="Shopping Cart"
+                   title="Shopping Cart">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                </a>
+
+
+                <!-- Login Button -->
+
+                <a href="/login/"
+                   class="login-btn"
+                   aria-label="Login">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <span>Login</span>
+
+                </a>
+
+
+                <!-- Mobile Menu Button -->
+
+                <button type="button"
+                        class="menu-toggle"
+                        id="menuToggle"
+                        aria-label="Open navigation"
+                        aria-controls="navLinks"
+                        aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================
+         Main Content
+    ====================================== -->
+
+    <main id="mainContent">
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+
+    <!-- =====================================
+         Footer
+    ====================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-wrapper">
+
+            <!-- Footer Call To Action -->
+
+            <div class="footer-cta">
+
+                <div>
+
+                    <span class="footer-tag">
+
+                        <i class="fa-solid fa-seedling"></i>
+
+                        A HEALTHIER TOMORROW
+
+                    </span>
+
+                    <h2>
+                        Good Food. Better Living.
+                    </h2>
+
+                    <p>
+                        Make healthy eating a part of
+                        your everyday life.
+                    </p>
+
+                </div>
+
+                <a href="/menu/"
+                   class="footer-cta-btn">
+
+                    Explore Our Menu
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+            <!-- Footer Main Container -->
+
+            <div class="footer-container">
+
+
+                <!-- Brand Information -->
+
+                <div class="footer-section footer-brand">
+
+                    <h2>
+                        Nutri<span>Veda</span>
+                    </h2>
+
+                    <p>
+                        Bringing together fresh ingredients,
+                        wholesome nutrition and delicious
+                        flavors for a healthier, happier you.
+                    </p>
+
+
+                    <!-- Social Media Links -->
+
+                    <div class="social-links">
+
+                        <a href="#"
+                           aria-label="Instagram"
+                           title="Instagram">
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                        </a>
+
+                        <a href="#"
+                           aria-label="Facebook"
+                           title="Facebook">
+
+                            <i class="fa-brands fa-facebook-f"></i>
+
+                        </a>
+
+                        <a href="#"
+                           aria-label="YouTube"
+                           title="YouTube">
+
+                            <i class="fa-brands fa-youtube"></i>
+
+                        </a>
+
+                        <a href="#"
+                           aria-label="WhatsApp"
+                           title="WhatsApp">
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Quick Links -->
+
+                <div class="footer-section">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="{% url 'home' %}">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'about' %}">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="/menu/">
+                                Our Menu
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="/plans/">
+                                Diet Plans
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="{% url 'contact' %}">
+                                Contact Us
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Services -->
+
+                <div class="footer-section">
+
+                    <h3>Our Services</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="/menu/">
+                                Healthy Meals
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="/menu/">
+                                Protein Bowls
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="/menu/">
+                                Fresh Salads
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="/plans/">
+                                Meal Subscription
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="/plans/">
+                                Nutrition Plans
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Contact Information -->
+
+                <div class="footer-section">
+
+                    <h3>Get In Touch</h3>
+
+                    <div class="footer-contact">
+
+                        <div>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <p>
+                                Gandhinagar, Gujarat, India
+                            </p>
+
+                        </div>
+
+                        <div>
+
+                            <i class="fa-solid fa-heart-pulse"></i>
+
+                            <p>
+                                Eat Healthy. Live Better.
+                            </p>
+
+                        </div>
+
+                        <div>
+
+                            <i class="fa-solid fa-headset"></i>
+
+                            <a href="{% url 'contact' %}">
+                                Customer Support
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Footer Bottom -->
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    &copy; {% now "Y" %} NutriVeda.
+
+                    All rights reserved.
+
+                </p>
+
+                <div class="footer-legal">
+
+                    <a href="/privacy/">
+                        Privacy Policy
+                    </a>
+
+                    <a href="/terms/">
+                        Terms & Conditions
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================
+         Global JavaScript
+    ====================================== -->
+
+   <script src="{% static 'js/script.js' %}?v=4"
+        defer></script>
+
+    <!-- Page Specific JavaScript -->
+
+    {% block scripts %}
+
+    {% endblock %}
+
+</body>
+
+</html>

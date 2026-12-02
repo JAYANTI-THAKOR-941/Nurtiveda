@@ -1,0 +1,527 @@
+/* =========================================
+   NutriVeda - Premium Hero Section
+========================================= */
+
+.hero {
+    position: relative;
+    background: linear-gradient(
+        120deg,
+        #fafbf6 0%,
+        #f0f5e8 100%
+    );
+    padding: 65px 30px 35px;
+    overflow: hidden;
+}
+
+.hero-container {
+    max-width: 1260px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 60px;
+    min-height: 520px;
+}
+
+
+/* =========================================
+   Hero Content
+========================================= */
+
+.hero-content {
+    position: relative;
+    z-index: 5;
+    animation: heroFadeIn 0.8s ease both;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    background: #e7eedb;
+    color: #527d32;
+    padding: 10px 18px;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 24px;
+}
+
+.hero-content h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(44px, 5.5vw, 82px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -2.5px;
+    color: #193d2b;
+}
+
+.hero-content h1 span {
+    color: #7c9d43;
+}
+
+.hero-description {
+    max-width: 510px;
+    font-size: 16px;
+    color: #68766b;
+    line-height: 1.9;
+    margin: 25px 0 32px;
+}
+
+
+/* =========================================
+   Hero Buttons
+========================================= */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 16px 26px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.hero-primary-btn {
+    background: #245638;
+    color: #ffffff;
+    border: 1px solid #245638;
+    box-shadow: 0 8px 20px rgba(36, 86, 56, 0.15);
+}
+
+.hero-primary-btn:hover {
+    background: #193d2b;
+    transform: translateY(-4px);
+}
+
+.hero-secondary-btn {
+    background: transparent;
+    color: #245638;
+    border: 1px solid #a5b6a2;
+}
+
+.hero-secondary-btn:hover {
+    background: #e3ecd8;
+    border-color: #245638;
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   Hero Highlights
+========================================= */
+
+.hero-highlights {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.hero-highlights span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #68766b;
+}
+
+.hero-highlights i {
+    color: #7c9d43;
+    font-size: 15px;
+}
+
+
+/* =========================================
+   Hero Image Area
+========================================= */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 520px;
+}
+
+.hero-circle {
+    position: absolute;
+    width: 85%;
+    max-width: 480px;
+    aspect-ratio: 1;
+    background: #dce8cc;
+    border-radius: 50%;
+}
+
+.hero-circle-outline {
+    position: absolute;
+    width: 95%;
+    max-width: 535px;
+    aspect-ratio: 1;
+    border: 1px dashed #a8bd8d;
+    border-radius: 50%;
+}
+
+.hero-food-image {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(
+        0 20px 25px rgba(25, 61, 43, 0.15)
+    );
+    animation: foodFloating 5s ease-in-out infinite;
+}
+
+
+/* =========================================
+   Floating Nutrition Cards
+========================================= */
+
+.nutrition-card {
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    padding: 14px 18px;
+    border: 1px solid #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 10px 40px rgba(25, 61, 43, 0.1);
+}
+
+.nutrition-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    background: #edf3e4;
+    color: #7c9d43;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.nutrition-card h4 {
+    color: #193d2b;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.nutrition-card p {
+    color: #68766b;
+    font-size: 11px;
+}
+
+.card-fresh {
+    top: 12%;
+    right: 0;
+    animation: cardFloating 4s ease-in-out infinite;
+}
+
+.card-healthy {
+    bottom: 12%;
+    left: 0;
+    animation: cardFloating 4s ease-in-out infinite;
+    animation-delay: 1.5s;
+}
+
+
+/* =========================================
+   Decorative Elements
+========================================= */
+
+.hero-decoration {
+    position: absolute;
+    color: #94ad6f;
+    opacity: 0.45;
+    font-size: 30px;
+}
+
+.decoration-one {
+    top: 5%;
+    left: 13%;
+    transform: rotate(-25deg);
+}
+
+.decoration-two {
+    bottom: 5%;
+    right: 10%;
+    transform: rotate(20deg);
+}
+
+
+/* =========================================
+   Benefits Section
+========================================= */
+
+.hero-benefits {
+    max-width: 1260px;
+    margin: 45px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    background: #ffffff;
+    border: 1px solid #e4eade;
+    border-radius: 16px;
+    padding: 28px 15px;
+    box-shadow: 0 8px 30px rgba(25, 61, 43, 0.04);
+}
+
+.benefit-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 5px 20px;
+    border-right: 1px solid #e1e7dc;
+}
+
+.benefit-item:last-child {
+    border-right: none;
+}
+
+.benefit-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: #edf3e4;
+    color: #527d32;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.benefit-item h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #193d2b;
+    margin-bottom: 5px;
+}
+
+.benefit-item p {
+    font-size: 12px;
+    color: #68766b;
+}
+
+
+/* =========================================
+   Animations
+========================================= */
+
+@keyframes heroFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes foodFloating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes cardFloating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+
+/* =========================================
+   Tablet Responsive
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .hero-container {
+        gap: 25px;
+        min-height: 450px;
+    }
+
+    .hero-visual {
+        min-height: 450px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(44px, 5.85vw, 60px);
+    }
+
+    .benefit-item {
+        padding: 5px 12px;
+    }
+
+    .benefit-item h3 {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================================
+   Mobile Responsive
+========================================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 40px 20px 25px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(36px, 9vw, 65px);
+        letter-spacing: -1.5px;
+    }
+
+    .hero-description {
+        margin: 20px auto 25px;
+        font-size: 15px;
+    }
+
+    .hero-buttons,
+    .hero-highlights {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 420px;
+        width: 100%;
+        max-width: 500px;
+        margin: auto;
+    }
+
+    .hero-food-image {
+        max-width: 380px;
+    }
+
+    .hero-benefits {
+        grid-template-columns: 1fr;
+        padding: 15px 20px;
+        margin-top: 20px;
+    }
+
+    .benefit-item {
+        justify-content: flex-start;
+        padding: 18px 10px;
+        border-right: none;
+        border-bottom: 1px solid #e1e7dc;
+    }
+
+    .benefit-item:last-child {
+        border-bottom: none;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+        padding: 9px 12px;
+    }
+
+    .hero-visual {
+        min-height: 340px;
+    }
+
+    .hero-food-image {
+        max-width: 280px;
+    }
+
+    .hero-highlights {
+        gap: 12px;
+    }
+
+    .nutrition-card {
+        padding: 9px 11px;
+        gap: 7px;
+    }
+
+    .nutrition-card h4 {
+        font-size: 11px;
+    }
+
+    .nutrition-card p {
+        font-size: 9px;
+    }
+
+    .nutrition-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 15px;
+    }
+
+    .card-fresh {
+        top: 7%;
+    }
+
+    .card-healthy {
+        bottom: 7%;
+    }
+
+    .hero-primary-btn,
+    .hero-secondary-btn {
+        padding: 14px 18px;
+        font-size: 12px;
+    }
+
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-content,
+    .hero-food-image,
+    .nutrition-card {
+        animation: none;
+    }
+
+}

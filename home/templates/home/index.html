@@ -1,0 +1,168 @@
+{% extends 'home/base.html' %}
+{% load static %}
+
+{% block title %}Home - NutriVeda{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}?v=2">
+{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-container">
+
+        <!-- Left Side Content -->
+        <div class="hero-content">
+
+            <div class="hero-label">
+                <i class="fa-solid fa-leaf"></i>
+                YOUR DAILY DOSE OF WELLNESS
+            </div>
+
+            <h1>
+                Healthy Food.<br>
+                Happy Life.<br>
+                <span>Better You.</span>
+            </h1>
+
+            <p class="hero-description">
+                Enjoy delicious, wholesome meals crafted
+                with fresh ingredients. Fuel your body,
+                nourish your mind and feel your best
+                every day with NutriVeda.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="hero-buttons">
+
+                <a href="/menu/" class="hero-primary-btn">
+                    Explore Menu
+                    <i class="fa-solid fa-arrow-up-right"></i>
+                </a>
+
+                <a href="{% url 'about' %}"
+                   class="hero-secondary-btn">
+                    Our Story
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <!-- Highlights -->
+            <div class="hero-highlights">
+
+                <span>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Fresh Ingredients
+                </span>
+
+                <span>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Wholesome Meals
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side Image -->
+        <div class="hero-visual">
+
+            <div class="hero-circle"></div>
+            <div class="hero-circle-outline"></div>
+
+            <img src="{% static 'images/hero.png' %}"
+                 alt="NutriVeda Healthy Nutrition Bowl"
+                 class="hero-food-image">
+
+            <!-- Floating Card 1 -->
+            <div class="nutrition-card card-fresh">
+
+                <div class="nutrition-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+
+                <div>
+                    <h4>Naturally Fresh</h4>
+                    <p>Made with goodness</p>
+                </div>
+
+            </div>
+
+            <!-- Floating Card 2 -->
+            <div class="nutrition-card card-healthy">
+
+                <div class="nutrition-icon">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+
+                <div>
+                    <h4>Eat Better</h4>
+                    <p>Live healthier</p>
+                </div>
+
+            </div>
+
+            <!-- Decorative Elements -->
+            <div class="hero-decoration decoration-one">
+                <i class="fa-solid fa-leaf"></i>
+            </div>
+
+            <div class="hero-decoration decoration-two">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bottom Features -->
+
+    <div class="hero-benefits">
+
+        <div class="benefit-item">
+
+            <div class="benefit-icon">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+
+            <div>
+                <h3>Fresh & Natural</h3>
+                <p>Carefully selected ingredients</p>
+            </div>
+
+        </div>
+
+        <div class="benefit-item">
+
+            <div class="benefit-icon">
+                <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+
+            <div>
+                <h3>Balanced Nutrition</h3>
+                <p>Goodness in every bite</p>
+            </div>
+
+        </div>
+
+        <div class="benefit-item">
+
+            <div class="benefit-icon">
+                <i class="fa-solid fa-truck-fast"></i>
+            </div>
+
+            <div>
+                <h3>Doorstep Delivery</h3>
+                <p>Fresh meals made convenient</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
